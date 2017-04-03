@@ -16,3 +16,7 @@ location /nginx_status {
 	deny all;
  }
 ```
+You can insert this inside your server {} block but it is recommended that you instead create a file inside your nginx configuration folder (ex /etc/nginx/) and include it.
+
+You can get the location block already prepared here: [ngginx_status.conf](https://raw.githubusercontent.com/eservicesgreece/cacti-go-tools/master/conf/nginx/nginx_status.conf) and just add the following in your nginx.conf (or in the config for the server you want to access the statistics from)
+``` include /etc/nginx/nginx_status.conf ```
