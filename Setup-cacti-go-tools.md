@@ -3,6 +3,8 @@ You will need to copy the binary to your path of choice (in the examples we assu
 
 Example:
 ```bash
+mkdir /etc/cacti-go-tools
+cp cacti-go-tools.json /etc/cacti-go-tools/
 cp cacti-go-tools /usr/bin;chmod +x /usr/bin/cacti-go-tools
 mkdir /etc/cacti-go-tools
 cp cacti-go-tools.json /etc/cacti-go-tools/
