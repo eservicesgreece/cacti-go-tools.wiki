@@ -30,7 +30,7 @@ You will need to add the following in your pool, the default pool (most installa
 ```bash
 pm.status_path = /phpfpm_status
 ```
-IMPORTANT: The current version of this tool doesn't provide multiple pools, it is planned to allow for an arbitrary number of pools, the issue is how to logically provide a cacti template, any ideas are welcome.
+IMPORTANT: The current version of this tool doesn't monitor multiple pools, it is planned to allow for an arbitrary number of pools, the issue is how to logically provide a cacti template, any ideas are welcome.
 
 # Setup SNMP
 You will need to setup an extend so that any SNMP client can retrieve the NGINX statistics.
