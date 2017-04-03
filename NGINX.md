@@ -7,7 +7,7 @@ You will need to:
 # Setup NGINX
 
 The default stub will look similar to this:
-`
+```
 location /nginx_status {
 	stub_status on;
 	access_log off;
@@ -15,4 +15,4 @@ location /nginx_status {
 	allow 127.0.0.1;
 	deny all;
  }
-`
+```
