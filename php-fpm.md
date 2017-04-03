@@ -27,7 +27,9 @@ include /etc/nginx/phpfpm_status.conf
 
 # Setup php-fpm status
 You will need to add the following in your pool, the default pool (most installations) should be in the www.conf file (common location /etc/php-fpm.d/).
-```pm.status_path = /phpfpm_status```
+```bash
+pm.status_path = /phpfpm_status
+```
 
 # Setup SNMP
 You will need to setup an extend so that any SNMP client can retrieve the NGINX statistics.
