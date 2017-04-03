@@ -47,3 +47,5 @@ For example if your server_name is localhost, your nginx stub location is /statu
     }
 }
 ```
+
+The snmp settings are not used for anything at this point.
