@@ -1,6 +1,7 @@
 This tool will retrieve the statistics from nginx and provide them to SNMP for your cacti installation.
 
 You will need to:
+* Setup cacti-go-tools
 * Setup NGINX to listen for the status stub (preferably only on the localhost)
 * Setup SNMP to use cacti-go-tools in order to provide the nginx extend
 
