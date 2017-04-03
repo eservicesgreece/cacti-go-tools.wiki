@@ -1,3 +1,4 @@
+# cacti-go-tools.json
 This file contains all required settings.
 
 It is in json format and in its current version it looks like this:
