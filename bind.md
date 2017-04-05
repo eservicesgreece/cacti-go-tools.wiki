@@ -14,7 +14,7 @@ statistics-file          "data/named_stats.txt";
 }
 ```
 
-# Setup cacti-go-tools
+# cacti-go-tools Configuration
 Edit the (/etc/cacti-go-tools/cacti-go-tools.json) and set the correct path for the statistics file like in the example:
 ```json
     "bind": {
