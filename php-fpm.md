@@ -32,6 +32,16 @@ pm.status_path = /phpfpm_status
 ```
 IMPORTANT: The current version of this tool doesn't monitor multiple pools, it is planned to allow for an arbitrary number of pools, the issue is how to logically provide a cacti template, any ideas are welcome.
 
+# cacti-go-tools Configuration
+Edit the (/etc/cacti-go-tools/cacti-go-tools.json) and set the correct path for the location stub like in the example:
+```json
+    "phpfpm": {
+        "uri": "http://127.0.0.1",
+        "path": "phpfpm_status",
+        "onemptyreturnzero": false
+    },
+```
+
 # Setup SNMP
 You will need to setup an extend so that any SNMP client can retrieve the NGINX statistics.
 To accomplish that you will need to add the following in your snmpd.conf
