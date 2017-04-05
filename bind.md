@@ -21,6 +21,7 @@ Edit the (/etc/cacti-go-tools/cacti-go-tools.json) and set the correct path for 
         "uri": "/var/named/data",
         "filename": "named_stats.txt",
         "onemptyreturnzero": false
+    }
 ```
 
 # Setup SNMP
