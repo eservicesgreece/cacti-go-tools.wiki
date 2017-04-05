@@ -22,6 +22,16 @@ You can get the location block already prepared here: [nginx_status.conf](https:
 include /etc/nginx/nginx_status.conf
 ```
 
+# cacti-go-tools Configuration
+Edit the (/etc/cacti-go-tools/cacti-go-tools.json) and set the correct path for the location stub like in the example:
+```json
+    "nginx": {
+        "uri": "http://127.0.0.1",
+        "path": "nginx_status",
+        "onemptyreturnzero": false
+    },
+```
+
 # Setup SNMP
 You will need to setup an extend so that any SNMP client can retrieve the NGINX statistics.
 To accomplish that you will need to add the following in your snmpd.conf
