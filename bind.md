@@ -25,10 +25,12 @@ Edit the (/etc/cacti-go-tools/cacti-go-tools.json) and set the correct path for 
 ```
 
 # Setup SNMP
-You will need to setup an extend so that any SNMP client can retrieve the NGINX statistics.
+You will need to setup an extend so that any SNMP client can retrieve the bind statistics.
 To accomplish that you will need to add the following in your snmpd.conf
 ```bash
-extend bind /usr/bin/cacti-go-tools engine bind
+extend bind /usr/bin/cacti-go-tools engine bind queries
+extend nsstats /usr/bin/cacti-go-tools engine bind nsstats
+extend bindrequests /usr/bin/cacti-go-tools engine bind requests
 ```
 
 # bind engine options
