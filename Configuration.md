@@ -5,6 +5,13 @@ It is in json format and in its current version it looks like this:
 ```json
 {
     "appname": "cacti-go-tools",
+    "general": {},
+    "logging": {
+        "enabled": false,
+        "level": "info",
+        "uri": "/var/log",
+        "filename": "cacti-go-tools.log"
+    },
     "snmp": {
         "timeout": "15",
         "community": "public",
@@ -15,11 +22,18 @@ It is in json format and in its current version it looks like this:
     },
     "nginx": {
         "uri": "http://127.0.0.1",
-        "path": "nginx_status"
+        "path": "nginx_status",
+        "onemptyreturnzero": false
     },
     "phpfpm": {
         "uri": "http://127.0.0.1",
-        "path": "phpfpm_status"
+        "path": "phpfpm_status",
+        "onemptyreturnzero": false
+    },
+    "bind": {
+        "uri": "/var/named/data",
+        "filename": "named_stats.txt",
+        "onemptyreturnzero": false
     }
 }
 ```
