@@ -8,7 +8,7 @@ Example
 chmod +x cacti-go-tools
 ./cacti-go-tools install config
 ./cacti-go-tools install binary
-chown +x /usr/bin/cacti-go-tools  (optional)
+chown +x /usr/bin/cacti-go-tools
 ```
 
 #Manual Installation
