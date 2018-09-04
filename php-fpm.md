@@ -46,6 +46,6 @@ Edit the (/etc/cacti-go-tools/cacti-go-tools.json) and set the correct path for 
 You will need to setup an extend so that any SNMP client can retrieve the NGINX statistics.
 To accomplish that you will need to add the following in your snmpd.conf
 ```bash
-extend nginx /usr/bin/cacti-go-tools engine phpfpm
+extend php-fpm /usr/bin/cacti-go-tools engine phpfpm
 ```
 
